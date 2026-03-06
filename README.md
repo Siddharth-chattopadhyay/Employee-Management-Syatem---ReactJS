@@ -1,17 +1,18 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Employee Management System is a React-based offline CRUD application that allows adding, editing, deleting, and viewing employee records.
+It also shows count number of employees and last added employee on top.
 
-Currently, two official plugins are available:
+## Modules
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Add Employee Form
+<img width="1440" height="765" alt="Screenshot 2026-03-06 at 11 16 39 AM" src="https://github.com/user-attachments/assets/0921390f-f921-43ef-b93a-5f1aa2c8d257" />
 
-## React Compiler
+### Employee List
+<img width="1439" height="769" alt="Screenshot 2026-03-06 at 11 19 45 AM" src="https://github.com/user-attachments/assets/94018dc1-ea62-4841-8502-4e53758fbcee" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Edit employee mode
+<img width="1437" height="766" alt="Screenshot 2026-03-06 at 11 20 39 AM" src="https://github.com/user-attachments/assets/565ec990-88a8-4c57-8502-bcb39b09a337" />
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Employee-Management-Syatem---ReactJS
+### Delete Confirmation
+<img width="1440" height="772" alt="Screenshot 2026-03-06 at 12 19 29 PM" src="https://github.com/user-attachments/assets/bd57dce8-a450-4c88-aa07-20800c1ada50" />
